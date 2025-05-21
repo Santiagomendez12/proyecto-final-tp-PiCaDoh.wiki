@@ -1,32 +1,20 @@
-# Nombre del Proyecto: PI-CA-DOH! 
+## Descripción del Juego
 
-## Integrantes del Grupo
- 
-- Mendez Santiago
-- Gonzalez Gael
-- Rodríguez Abhay
+**Pi-Ca-Doh!** es un videojuego de cartas por turnos donde dos jugadores se enfrentan en partidas estratégicas utilizando mazos personalizados. Inspirado en el clásico *Yu-Gi-Oh!*, pero con mecánicas y lore originales, el juego propone:
 
-## Descripción Corta del Juego 
+- Batallas dinámicas por red LAN (local).
+- Una fase de selección tipo *draft* antes del duelo, donde se eligen cartas entre pares aleatorios.
+- Mazos compuestos por 22 cartas: 15 de tipo *personaje* y 7 de tipo *efecto*.
+- Progresión por turnos que habilita o restringe la invocación de cartas según su nivel.
+- Campo de batalla con:
+  - 5 casillas para personajes
+  - 2 casillas para efectos
+  - 1 casilla central donde el sistema invoca una carta de campo cada cinco turnos
+- Mecánica estratégica de invocación por niveles:
+  - **Turnos 1-2:** Solo niveles 1 y 2
+  - **Turno 3-4:** Se habilita nivel 3
+  - **Turno 5:** Se habilita nivel 4
+  - **Turno 6 en adelante:** Niveles bajos comienzan a quedar inhabilitados
+- El menú incluye una sección "LORE" donde los jugadores pueden explorar las historias interconectadas detrás de cada carta tipo personaje, creando un universo narrativo inmersivo.
 
-**Pi-Ca-Doh!** Es un videojuego de cartas por turnos donde dos jugadores se enfrentan en un duelo
-estratégico utilizando mazos personalizados. Inspirado en el clásico Yu-Gi-Oh!, pero con mecánicas y
-lore originales, el juego propone batallas dinámicas, una selección de cartas previa a cada partida y un
-universo narrativo único detrás de cada personaje.
-
-## Tecnologías Utilizadas 
--LibGDX como framework principal para el desarrollo
--Plataformas Objetivo: 
--Escritorio (Windows)
-
-##Cómo Compilar y Ejecutar 
-
-1. Clonar este repositorio: 
-
-git clone https://github.com/Santiagomendez12/proyecto-final-tp-PiCaDoh
-
-2. Importar el proyecto en un IDE como IntelliJ IDEA o Eclipse 
-3. Configurar las dependencias de Gradle (esto se hace automáticamente al abrir el proyecto si tenés Gradle instalado).
-4. Ejecutar el proyecto desde la configuración del launcher de escritorio (`DesktopLauncher`).
-
-## Estado Actual del Proyecto
-Configuración inicial y estructura del proyecto.
+La planificación es clave: las cartas tienen ventanas de oportunidad específicas para ser invocadas. Usar muchas cartas de nivel alto puede ser riesgoso si no se alcanza el turno adecuado.
