@@ -17,4 +17,4 @@
   - **Turno 6 en adelante:** Niveles bajos comienzan a quedar inhabilitados
 - El menú incluye una sección "LORE" donde los jugadores pueden explorar las historias interconectadas detrás de cada carta tipo personaje, creando un universo narrativo inmersivo.
 
-La planificación es clave: las cartas tienen ventanas de oportunidad específicas para ser invocadas. Usar muchas cartas de nivel alto puede ser riesgoso si no se alcanza el turno adecuado.
+La planificación es clave! las cartas tienen ventajas de oportunidad específicas para ser invocadas. Usar muchas cartas de nivel alto puede ser riesgoso si no se alcanza el turno adecuado.
