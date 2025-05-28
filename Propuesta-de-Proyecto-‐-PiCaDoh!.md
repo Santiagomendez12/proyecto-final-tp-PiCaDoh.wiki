@@ -102,7 +102,7 @@ El campo de juego se dividirá en zonas específicas:
 
 ### Así es el campo de Yu-Gi-Oh! tradicional:
 
-![Campo de YUGIHO]()
+![img1](https://github.com/user-attachments/assets/ce59dea3-af30-47cf-a817-1ac6c9379287)
 
 Nosotros pensamos darle nuestro estilo, pero nos basaremos en un campo así.
 
@@ -138,8 +138,10 @@ En el caso del **LORE**, una ventana emergente mostrará la historia completa de
 
 (Aquí haremos una fusión entre diferentes tipos de cómo es la carta, con cartas como las de *Yu-Gi-Oh!*, *Magic: The Gathering*, *Hearthstone*). Cartas en las que nos basaremos, pero obviamente dándole originalidad y nuestro estilo.
 
-![Cartas de YUGIHO]()
-![Cartas de YUGIHO]()
-![Cartas de YUGIHO]()
+![img2](https://github.com/user-attachments/assets/033531bb-ad35-4273-93bb-a1c94c859566)
+
+![img3](https://github.com/user-attachments/assets/5380381d-f5d8-4c35-a105-887bcb567989)
+
+![img4](https://github.com/user-attachments/assets/1c7accd2-8d15-46a0-b58d-af6d0d5163c4)
 
 **Nota:** Los gráficos serán creados con herramientas de edición digital o a mano alzada y digitalizados, y se irán incorporando progresivamente a medida que avance el desarrollo visual del proyecto.
